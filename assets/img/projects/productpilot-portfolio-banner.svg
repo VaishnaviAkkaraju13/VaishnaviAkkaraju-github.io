@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">ProductPilot — product strategy and delivery</title>
+<desc id="desc">A polished wide portfolio illustration in deep navy, lavender and violet, showing a connected product lifecycle from discovery and requirements to roadmap, sprint delivery and analytics.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111126"/><stop offset=".55" stop-color="#21183f"/><stop offset="1" stop-color="#302052"/></linearGradient>
+  <linearGradient id="lav" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d7caff"/><stop offset="1" stop-color="#8d70e8"/></linearGradient>
+  <linearGradient id="violet" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#a88cf4"/><stop offset="1" stop-color="#6e50c8"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#080719" flood-opacity=".35"/></filter>
+  <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#bdaaff" opacity=".18"/></pattern>
+</defs>
+<rect width="1600" height="900" rx="36" fill="url(#bg)"/>
+<rect width="1600" height="900" rx="36" fill="url(#dots)"/>
+<circle cx="1400" cy="90" r="360" fill="#8e70e8" opacity=".08"/>
+<circle cx="120" cy="850" r="330" fill="#9b7bea" opacity=".07"/>
+<path d="M0 660 C360 560 500 900 900 740 S1350 610 1600 700" fill="none" stroke="#a88cf4" stroke-opacity=".12" stroke-width="2"/>
+<text x="100" y="112" fill="#c7b7ff" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="6">INQUIX · PRODUCT INNOVATION</text>
+<text x="100" y="205" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="76" font-weight="750">ProductPilot</text>
+<text x="104" y="258" fill="#d1c9e8" font-family="Inter,Arial,sans-serif" font-size="29">From product discovery to delivery.</text>
+<g font-family="Inter,Arial,sans-serif" font-size="18" font-weight="600">
+<rect x="102" y="302" width="160" height="42" rx="21" fill="#8c70e8" fill-opacity=".22" stroke="#bba8ff" stroke-opacity=".45"/>
+<text x="182" y="329" text-anchor="middle" fill="#e6ddff">PRODUCT STRATEGY</text>
+<rect x="278" y="302" width="130" height="42" rx="21" fill="#8c70e8" fill-opacity=".22" stroke="#bba8ff" stroke-opacity=".45"/>
+<text x="343" y="329" text-anchor="middle" fill="#e6ddff">AI-ASSISTED</text>
+<rect x="424" y="302" width="145" height="42" rx="21" fill="#8c70e8" fill-opacity=".22" stroke="#bba8ff" stroke-opacity=".45"/>
+<text x="496" y="329" text-anchor="middle" fill="#e6ddff">AGILE DELIVERY</text>
+</g>
+<!-- Lifecycle line -->
+<path d="M140 448 H1450" stroke="#9e83ed" stroke-opacity=".42" stroke-width="3" stroke-dasharray="8 12"/>
+<g filter="url(#shadow)">
+  <rect x="90" y="400" width="1420" height="380" rx="28" fill="#f4f0ff"/>
+</g>
+<!-- top bar -->
+<rect x="90" y="400" width="1420" height="66" rx="28" fill="#282044"/>
+<rect x="90" y="438" width="1420" height="28" fill="#282044"/>
+<circle cx="128" cy="433" r="7" fill="#b8a5f7"/><circle cx="153" cy="433" r="7" fill="#8e74db"/><circle cx="178" cy="433" r="7" fill="#66519f"/>
+<text x="220" y="440" fill="#f5f0ff" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="600">PRODUCT WORKSPACE</text>
+<text x="1450" y="440" text-anchor="end" fill="#cbbdff" font-family="Inter,Arial,sans-serif" font-size="16">MVP CONCEPT</text>
+<!-- stage cards -->
+<g font-family="Inter,Arial,sans-serif">
+  <g>
+    <rect x="125" y="510" width="250" height="205" rx="18" fill="#fff"/>
+    <circle cx="170" cy="558" r="23" fill="#eee8ff"/><path d="M160 558 q10 -18 20 0 q-10 18 -20 0 M170 580 v-8" fill="none" stroke="#7859d0" stroke-width="3" stroke-linecap="round"/>
+    <text x="158" y="618" fill="#30244f" font-size="23" font-weight="700">Discover</text>
+    <text x="158" y="650" fill="#766c8d" font-size="16">Ideas · Users · Problems</text>
+    <rect x="158" y="675" width="175" height="7" rx="4" fill="#e9e2f8"/><rect x="158" y="675" width="125" height="7" rx="4" fill="#a58af0"/>
+  </g>
+  <g>
+    <rect x="405" y="510" width="250" height="205" rx="18" fill="#fff"/>
+    <circle cx="450" cy="558" r="23" fill="#eee8ff"/><path d="M440 546 h17 l7 7 v18 h-24z M457 546 v8 h7 M445 562 h14 M445 568 h14" fill="none" stroke="#7859d0" stroke-width="2.5" stroke-linejoin="round"/>
+    <text x="438" y="618" fill="#30244f" font-size="23" font-weight="700">Define</text>
+    <text x="438" y="650" fill="#766c8d" font-size="16">PRDs · Stories · Scope</text>
+    <rect x="438" y="675" width="175" height="7" rx="4" fill="#e9e2f8"/><rect x="438" y="675" width="145" height="7" rx="4" fill="#a58af0"/>
+  </g>
+  <g>
+    <rect x="685" y="510" width="250" height="205" rx="18" fill="#fff"/>
+    <circle cx="730" cy="558" r="23" fill="#eee8ff"/><path d="M718 548 h24 M718 558 h24 M718 568 h15 M722 544 v28 M738 544 v28" fill="none" stroke="#7859d0" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="718" y="618" fill="#30244f" font-size="23" font-weight="700">Plan</text>
+    <text x="718" y="650" fill="#766c8d" font-size="16">Roadmaps · Priorities</text>
+    <rect x="718" y="675" width="175" height="7" rx="4" fill="#e9e2f8"/><rect x="718" y="675" width="112" height="7" rx="4" fill="#a58af0"/>
+  </g>
+  <g>
+    <rect x="965" y="510" width="250" height="205" rx="18" fill="#fff"/>
+    <circle cx="1010" cy="558" r="23" fill="#eee8ff"/><path d="M998 548 h24 v20 h-24z M1003 554 h14 M1003 560 h10 M1003 566 h7" fill="none" stroke="#7859d0" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="998" y="618" fill="#30244f" font-size="23" font-weight="700">Execute</text>
+    <text x="998" y="650" fill="#766c8d" font-size="16">Sprints · Tasks · Teams</text>
+    <rect x="998" y="675" width="175" height="7" rx="4" fill="#e9e2f8"/><rect x="998" y="675" width="95" height="7" rx="4" fill="#a58af0"/>
+  </g>
+  <g>
+    <rect x="1245" y="510" width="230" height="205" rx="18" fill="#fff"/>
+    <circle cx="1290" cy="558" r="23" fill="#eee8ff"/><path d="M1279 568 l8 -9 6 5 10 -13 M1303 551 v7 h-7" fill="none" stroke="#7859d0" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1278" y="618" fill="#30244f" font-size="23" font-weight="700">Deliver</text>
+    <text x="1278" y="650" fill="#766c8d" font-size="16">QA · Releases · Insights</text>
+    <rect x="1278" y="675" width="160" height="7" rx="4" fill="#e9e2f8"/><rect x="1278" y="675" width="75" height="7" rx="4" fill="#a58af0"/>
+  </g>
+</g>
+<g fill="#a991f3"><path d="M380 602 l10 8 -10 8z"/><path d="M660 602 l10 8 -10 8z"/><path d="M940 602 l10 8 -10 8z"/><path d="M1220 602 l10 8 -10 8z"/></g>
+<text x="1500" y="846" text-anchor="end" fill="#c7b7ff" font-family="Inter,Arial,sans-serif" font-size="17" letter-spacing="3">IN DEVELOPMENT</text>
+</svg>

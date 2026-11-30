@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="Inter,Segoe UI,Arial,sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f0ff"/><stop offset="1" stop-color="#ddd2fa"/></linearGradient>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#5b3fc4" flood-opacity=".18"/></filter></defs>
+<rect width="640" height="360" fill="url(#bg)"/>
+<g filter="url(#sh)"><rect x="30" y="30" width="580" height="300" rx="18" fill="#fff"/></g>
+<text x="56" y="68" font-size="16" font-weight="600" fill="#14173d">Student health metrics</text>
+<circle cx="140" cy="175" r="58" fill="none" stroke="#ece7fb" stroke-width="26"/>
+<circle cx="140" cy="175" r="58" fill="none" stroke="#5b3fc4" stroke-width="26" stroke-dasharray="190 400" transform="rotate(-90 140 175)"/>
+<circle cx="140" cy="175" r="58" fill="none" stroke="#b9a6f5" stroke-width="26" stroke-dasharray="80 400" stroke-dashoffset="-190" transform="rotate(-90 140 175)"/>
+<text x="140" y="181" font-size="14" text-anchor="middle" fill="#14173d">Stress</text>
+<g font-size="12" fill="#5a5d75"><text x="350" y="278">Sleep</text><text x="394" y="278">Diet</text><text x="436" y="278">Study</text><text x="480" y="278">Social</text><text x="524" y="278">Env.</text></g>
+<rect x="360" y="180" width="28" height="70" rx="5" fill="#b9a6f5"/><rect x="404" y="140" width="28" height="110" rx="5" fill="#8a70e6"/><rect x="448" y="100" width="28" height="150" rx="5" fill="#5b3fc4"/><rect x="492" y="155" width="28" height="95" rx="5" fill="#8a70e6"/><rect x="536" y="125" width="28" height="125" rx="5" fill="#b9a6f5"/>
+<path d="M56 292 L120 292 L136 270 L156 312 L174 284 L190 292 L236 292" fill="none" stroke="#e0507a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

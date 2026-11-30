@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="Inter,Segoe UI,Arial,sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f0ff"/><stop offset="1" stop-color="#ddd2fa"/></linearGradient>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#5b3fc4" flood-opacity=".18"/></filter></defs>
+<rect width="640" height="360" fill="url(#bg)"/>
+<g filter="url(#sh)"><rect x="30" y="70" width="86" height="108" rx="8" fill="#fff"/><rect x="42" y="86" width="40" height="7" rx="3" fill="#5b3fc4"/><rect x="42" y="104" width="62" height="5" rx="2.5" fill="#d9d2f0"/><rect x="42" y="118" width="48" height="5" rx="2.5" fill="#d9d2f0"/><rect x="42" y="132" width="62" height="5" rx="2.5" fill="#d9d2f0"/><rect x="42" y="146" width="48" height="5" rx="2.5" fill="#d9d2f0"/><rect x="42" y="160" width="62" height="5" rx="2.5" fill="#d9d2f0"/></g><g filter="url(#sh)"><rect x="52" y="150" width="86" height="108" rx="8" fill="#fff"/><rect x="64" y="166" width="40" height="7" rx="3" fill="#5b3fc4"/><rect x="64" y="184" width="62" height="5" rx="2.5" fill="#d9d2f0"/><rect x="64" y="198" width="48" height="5" rx="2.5" fill="#d9d2f0"/><rect x="64" y="212" width="62" height="5" rx="2.5" fill="#d9d2f0"/><rect x="64" y="226" width="48" height="5" rx="2.5" fill="#d9d2f0"/><rect x="64" y="240" width="62" height="5" rx="2.5" fill="#d9d2f0"/></g><path d="M150 190 L205 190" stroke="#5b3fc4" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/><path d="M200 182 L212 190 L200 198" fill="none" stroke="#5b3fc4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#sh)"><rect x="225" y="36" width="385" height="288" rx="18" fill="#fff"/></g>
+<rect x="395" y="58" width="195" height="34" rx="17" fill="#5b3fc4"/><text x="412" y="80" font-size="14" fill="#fff">What is the refund policy?</text>
+<rect x="245" y="106" width="300" height="90" rx="16" fill="#efeaff"/>
+<rect x="262" y="124" width="250" height="7" rx="3.5" fill="#8a70e6"/><rect x="262" y="140" width="210" height="7" rx="3.5" fill="#b9a6f5"/>
+<rect x="262" y="164" width="86" height="22" rx="11" fill="#fff" stroke="#5b3fc4"/><text x="274" y="180" font-size="12" fill="#5b3fc4">Source 1</text>
+<rect x="356" y="164" width="86" height="22" rx="11" fill="#fff" stroke="#5b3fc4"/><text x="368" y="180" font-size="12" fill="#5b3fc4">Source 2</text>
+<rect x="395" y="216" width="195" height="34" rx="17" fill="#5b3fc4"/><text x="412" y="238" font-size="14" fill="#fff">Who won the match?</text>
+<rect x="245" y="264" width="300" height="42" rx="16" fill="#fff3e6" stroke="#f0b66b"/><text x="262" y="290" font-size="13" fill="#8a5a12">Out of scope: I cannot answer that.</text>
+</svg>
